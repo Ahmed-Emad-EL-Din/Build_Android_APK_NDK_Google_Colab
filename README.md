@@ -1,7 +1,7 @@
 # 📱 Universal Android App & Native NDK Cloud Compiler Engine
 ### ⚡ The Self-Healing Master Pipeline for Kotlin, C++, CMake, & High-Performance Compilation Matrices
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/YOUR_USERNAME/YOUR_REPOSITORY/blob/main/Universal_Android_NDK_Builder.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1osrU6xm2hAF_XnvKJGAOMb_ZBgw08dh5?usp=sharing)
 
 ---
 
