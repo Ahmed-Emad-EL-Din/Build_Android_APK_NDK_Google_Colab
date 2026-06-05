@@ -1,0 +1,6 @@
+{
+  "name": "Android NDK Colab README Generator",
+  "description": "An interactive utility to customize, preview, and generate SEO-optimized README.md files and Colab markdown cells for the Universal Android App & Native NDK Cloud Compiler Engine.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
